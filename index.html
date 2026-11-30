@@ -1,5 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lan<!DOCTYPE html>
+  <head>
+    <tittle>student question form
+    </tittle>
+    <style>
+      body{
+        font-family: Arial;
+        text-align: center;
+      }
+      h1{
+        color: black;
+      }
+      input{
+        padding: 8px;
+      }
+      select {
+        padding: 8px;
+      }
+      button {
+        padding: 10px 20px;
+      }
+    </style>
+  </head>
+  <body style="background-color:gold">
+    <h1>student question form</h1>
+    <p>fill in the form to ask a question</p>
+    <h2>About you</h2>
+    <form>
+      <label>Name:</label>
+  <input type="text" id="studentName" placeholder ="Enter your  name" required>
+      <br><br>
+    <label> subject:</label>
+    <select id="subject">
+      <option>Mathematics</option>
+    <option>science</option>
+      <option>technology</option>
+    </select>
+      <br><br>
+      <label>Explanation level:</label>
+      <select id="level">
+        <option></option>
+        <option>Beginner</option>
+        <option>Advance</option>
+         </select>
+      <br><br>
+      <button type="submit">submit </button>
+    </form>
+    </form>
+    <h2>Your Question</h2>
+    <label>Your Question:</label>
+    <input type="text" id="myQuestion" placeholder="Type your question here">
+    <br><br>
+    <button type="button" onclick="showQuestion()">
+      Show My Question
+    </button>
+    <h2>LearnAI Answer</h2>
+    <p id="demo">Answer will appear here</p>
+    <script>
+      function showQuestion(){
+        let studentName = document.getElementById("studentName").value;
+        let subject = document.getElementById("subject").value;
+        let level = document.getElementById("level").value;
+        let question = document.getElementById("myQuestion").value;
+        document.getElementById("demo").innerHTML = "You asked: " + question;
+      }
+    </script>
+  </body>
+</html>g="en">
 <head>
   <meta charset="UTF-8">
   <title>Ask AI Tutor</title>
