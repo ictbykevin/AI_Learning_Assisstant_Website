@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html>
   <head>
-    <tittle>student question form
-    </tittle>
+    <title>student question form
+    </title>
     <style>
       body{
         font-family: Arial;
@@ -20,9 +19,39 @@
       button {
         padding: 10px 20px;
       }
+      body {
+        margin: 0;
+      }
+      header{
+        background-color: aquamarine;
+        color: black;
+        padding: 15px;
+        text-align: center;
+      }
+      header h1 {
+        color: white;
+        margin: 0;
+        font-size: 32px;
+      }
+      header p{
+        color: lightgrey;
+        margin: 5px;
+      }
+      footer {
+        background-color: black;
+        color: white;
+        padding: 15px;
+        text-align: center;
+        margin-top: 20px;
+      }
     </style>
   </head>
   <body style="background-color:gold">
+    <header>
+      <h1>LearningAI</h1>
+      <p>Ask a question. Learn anything.</p>
+    </header>
+    <main>
     <h1>student question form</h1>
     <p>fill in the form to ask a question</p>
     <h2>About you</h2>
@@ -56,15 +85,18 @@
     </button>
     <h2>LearnAI Answer</h2>
     <p id="demo">Answer will appear here</p>
+    </main>
+    <footer>
+      <p>Built by Prince, Princess & Sifa</p>
+    </footer>
     <script>
       function showQuestion(){
         let studentName = document.getElementById("studentName").value;
         let subject = document.getElementById("subject").value;
         let level = document.getElementById("level").value;
         let question = document.getElementById("myQuestion").value;
-        document.getElementById("demo").innerHTML = "You asked: " + question;
+        document.getElementById("demo").innerHTML = "hello " + studentName +
       }
     </script>
   </body>
-</html> 
-  
+</html>
