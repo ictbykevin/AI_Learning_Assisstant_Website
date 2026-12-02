@@ -95,7 +95,10 @@
         let subject = document.getElementById("subject").value;
         let level = document.getElementById("level").value;
         let question = document.getElementById("myQuestion").value;
-        document.getElementById("demo").innerHTML = "hello " + studentName +
+        if (question ==""){
+          document.getElementById("demo").innerHTML = "Please type a question first";
+        } else{
+        document.getElementById("demo").innerHTML = "hello" + studentName + "<br>Subject: " + subject + "<br>Level: " + level + "<br>You asked: " + question;
       }
     </script>
   </body>
